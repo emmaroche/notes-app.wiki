@@ -1,6 +1,5 @@
-Welcome to the notes-app wiki!
-
-In the first lab for the notes app I:
+### Notes-app V1
+V1 additions for the notes-app :
 
 1. Added a menu
 1. Refactored the menu code
