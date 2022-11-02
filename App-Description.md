@@ -1,5 +1,5 @@
 ## App Description
-This a console Note app written in Kotlin. 
+This a console Note app written in Kotlin for Assignment 2. 
 Intellij was used to create and run this app.
 JUnit 5 was used to test the app.
 
