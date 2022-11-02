@@ -1,6 +1,6 @@
 # App Functionality
 
-As part of the practical class conducted on week 6 & 7 of the college term, I completed the assigned notes-app labs which included the following functionality:
+**As part of the practical class conducted on week 6 & 7 of the college term, I completed the assigned notes-app labs which included the following functionality:**
 
 -  Added functionality to update a note
 
