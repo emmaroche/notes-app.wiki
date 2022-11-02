@@ -1,4 +1,4 @@
-### App Functionality
+# App Functionality
 
 As part of the practical class conducted on week 4 of the college term, I completed the assigned notes-app lab which included the following functionality:
 
