@@ -5,7 +5,7 @@ As part of the practical class conducted on week 5 of the college term, I comple
 
 - Created a new package called models in the src/main/kotlin package, in this new package a new kotlin class called Note was created (singular note)
 
-- Create a new package called controllers in the src/main/kotlin package, in this new package a new kotlin class called NoteAPI was created (collection of notes)
+- Created a new package called controllers in the src/main/kotlin package, in this new package a new kotlin class called NoteAPI was created (collection of notes)
 
 - Added functionality that allows a user to add a note
 
