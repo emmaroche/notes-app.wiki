@@ -29,4 +29,4 @@ in the labs.
 
 * Made minor code fixes to NoteAPI.kt and updated the related JUnit tests to accommodate for these fixes
 
-_(The lab work was put into the Version 4.0 release)_
+_(The assignment work was put into the Version 4.0 release)_
