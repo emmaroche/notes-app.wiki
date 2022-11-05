@@ -7,9 +7,13 @@ in the labs.
 
 * Incorporated two new input fields to the note class (note contents and note progress (To-do, doing, done))
 
+  * The note class now contained noteTitle, noteContents, noteCategory, notePriority, noteProgress, isNoteArchived
+
 * Added new utility classes in the utils folder for validation purposes
 
 * Added functionality to mark a note as completed (this will automatically change the progress to done)
+
+  * The note class now contains noteTitle, noteContents, noteCategory, notePriority, noteProgress, isNoteArchived, isNoteCompleted
 
 * Added additional list methods (list completed notes, list notes in alphabetical order of the titles, list notes by specified priority and list notes by specified progress)
 
