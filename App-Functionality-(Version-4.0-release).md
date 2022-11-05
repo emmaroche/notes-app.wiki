@@ -4,29 +4,25 @@ For Assignment 2, the task was given to add on additional work that was not spec
 in the labs.
 
 **The additional work I added as part of the assignment include:**
--  Added functionality to update a note
 
--  Added functionality to delete a note
+* Incorporated two new input fields to the note class (note contents and note progress (To-do, doing, done))
 
--  Added dependencies to Gradle for XML and JSON persistence
+* Added new utility classes in the utils folder for validation purposes
 
--  Created a new persistence package and added a series of classes and interfaces to it
+* Added functionality to mark a note as completed (this will automatically change the progress to done)
 
--  Updated the NoteAPI constructor to take a parameter indicating the serialization  
-   type e.g. JSON, XML
+* Added additional list methods (list completed notes, list notes in alphabetical order of the titles, list notes by specified priority and list notes by specified progress)
 
--  Updated NoteAPI to use the new serialization classes and interfaces
+* Added additional count methods (numberOfCompletedNotes, numberOfNotesByProgress)
 
--  Added functionality to archive a note
+* Added a search submenu for that includes the searching functionalities
 
--  Added a submenu for that includes the listing functionalities
+* Improved user interface of the app
 
--  Added functionality to search for a note by title
+* Included Gradle logging
 
--  Refactored numberOf and all list functions to use Lambdas
+* Added JUnit tests for the applicable functionality above
 
--  Refactored the joinString code so that it is in a helper function
-
--  Added JUnit tests for the applicable functionality above
+* Made minor code fixes to NoteAPI.kt and updated the related JUnit tests to accommodate for these fixes
 
 _(The lab work was put into the Version 4.0 release)_
